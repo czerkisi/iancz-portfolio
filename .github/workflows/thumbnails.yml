@@ -31,28 +31,3 @@ jobs:
         uses: EndBug/add-and-commit@v9
         with:
           message: 'Add thumbnail images'
-
-  deploy-github-pages:
-    runs-on: ubuntu-latest
-    needs: generate-thumbnails
-    steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v2
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v2
-        with:
-          node-version: '21'
-
-      - name: Install dependencies
-        run: npm install
-
-      - name: Build project
-        run: npm run build
-
-      - name: Deploy
-        uses: JamesIves/github-pages-deploy-action@releases/v3
-        with:
-          ACCESS_TOKEN: $
-          BRANCH: gh-pages
-          FOLDER: dist
