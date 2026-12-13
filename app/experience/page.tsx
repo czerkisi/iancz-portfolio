@@ -5,12 +5,18 @@ import { Button } from "@/components/ui/button"
 
 const experiences = [
   {
-    title: "Software Engineer",
+    title: "SI Software Engineer",
+    company: "U.S. Department of the Treasury",
+    period: "June 2026 - Present",
+    logo: "/icons/treasury.svg",
+  },
+  {
+    title: "Software Engineer I",
     company: "JPMorganChase",
     location: "Jersey City, New Jersey",
-    period: "February 2025 - Present",
+    period: "February 2025 - June 2026",
     description:
-      "Working on cloud architecture and infrastructure projects, contributing to the development of scalable and efficient solutions for enterprise-level applications.",
+      "Developed native Kubernetes solutions to manage security and compliance across cloud applications serving tens of millions of customers. Modernized legacy deployment methods to improve reliability, maintainability, and lower cost. Investigated and resolved critical incidents in large-scale application deployments. Owned end-to-end projects and initiatives and ensured expectations and timelines were met.",
     logo: "/icons/jpmc.png",
   },
   {
@@ -77,7 +83,7 @@ export default function ExperiencePage() {
                     {experience.location && <p className="text-sm font-medium">{experience.location}</p>}
                     <p className="text-sm text-muted-foreground">{experience.period}</p>
                   </div>
-                  <p className="text-sm text-muted-foreground">{experience.description}</p>
+                  {experience.description && <p className="text-sm text-muted-foreground">{experience.description}</p>}
                 </div>
               </Card>
             </div>
