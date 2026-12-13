@@ -15,8 +15,12 @@ const experiences = [
     company: "JPMorganChase",
     location: "Jersey City, New Jersey",
     period: "February 2025 - June 2026",
-    description:
-      "Developed native Kubernetes solutions to manage security and compliance across cloud applications serving tens of millions of customers. Modernized legacy deployment methods to improve reliability, maintainability, and lower cost. Investigated and resolved critical incidents in large-scale application deployments. Owned end-to-end projects and initiatives and ensured expectations and timelines were met.",
+    description: [
+      "Developed native Kubernetes solutions to manage security and compliance across cloud applications serving tens of millions of customers.",
+      "Modernized legacy deployment methods to improve reliability, maintainability, and lower cost.",
+      "Investigated and resolved critical incidents in large-scale application deployments.",
+      "Owned end-to-end projects and initiatives and ensured expectations and timelines were met.",
+    ],
     logo: "/icons/jpmc.png",
   },
   {
@@ -24,8 +28,10 @@ const experiences = [
     company: "JPMorganChase",
     location: "Jersey City, New Jersey",
     period: "June 2024 - August 2024",
-    description:
-      "Worked on a cloud architecture team to consult and assist with application migrations to Public Cloud, and contributed to a Product as a Platform infrastructure automation tool for hundreds of product teams.",
+    description: [
+      "Consulted on application migrations to public cloud as part of a cloud architecture team.",
+      "Contributed to a product-as-a-platform infrastructure automation tool used by hundreds of product teams.",
+    ],
     logo: "/icons/jpmc.png",
   },
   {
@@ -33,8 +39,10 @@ const experiences = [
     company: "JPMorganChase",
     location: "Jersey City, New Jersey",
     period: "May 2023 - August 2023",
-    description:
-      "Developed full stack applications in an AWS environment, deployed on Amazon Web Services, and wrote microservices to manage databases and web applications.",
+    description: [
+      "Developed full-stack applications in an AWS environment.",
+      "Wrote microservices to manage databases and web applications.",
+    ],
     logo: "/icons/jpmc.png",
   },
   {
@@ -42,8 +50,9 @@ const experiences = [
     company: "Intrepid Control Systems",
     period: "May 2022 - August 2022",
     location: "Troy, Michigan",
-    description:
+    description: [
       "Created and debugged vehicle network solutions using C#, Python, and proprietary languages for Fortune 500 companies and major conferences.",
+    ],
     logo: "/icons/intrepidcs.png",
   },
 ]
@@ -83,7 +92,13 @@ export default function ExperiencePage() {
                     {experience.location && <p className="text-sm font-medium">{experience.location}</p>}
                     <p className="text-sm text-muted-foreground">{experience.period}</p>
                   </div>
-                  {experience.description && <p className="text-sm text-muted-foreground">{experience.description}</p>}
+                  {experience.description && (
+                    <ul className="list-disc space-y-2 pl-5 text-sm text-muted-foreground">
+                      {experience.description.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </Card>
             </div>

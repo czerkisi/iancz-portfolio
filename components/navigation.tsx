@@ -4,7 +4,7 @@ import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
-import { Menu } from "lucide-react"
+import { Github, Linkedin, Menu } from "lucide-react"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 import { useState } from "react"
 
@@ -13,8 +13,6 @@ const routes = [
   { href: "/experience", label: "Experience" },
   { href: "/education", label: "Education" },
   { href: "/certifications", label: "Certifications" },
-  { href: "/projects", label: "Projects" },
-  { href: "mailto:ian.se.inbound@proton.me", label: "Connect" },
 ]
 
 export function Navigation() {
@@ -65,6 +63,14 @@ export function Navigation() {
             </Link>
           ))}
         </nav>
+        <div className="flex items-center gap-4">
+          <Link href="https://github.com/czerkisi" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="text-muted-foreground hover:text-foreground">
+            <Github className="h-5 w-5" />
+          </Link>
+          <Link href="https://www.linkedin.com/in/ian-czerkis/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-muted-foreground hover:text-foreground">
+            <Linkedin className="h-5 w-5" />
+          </Link>
+        </div>
       </div>
     </header>
   )
