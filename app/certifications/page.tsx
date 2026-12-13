@@ -3,6 +3,13 @@ import { Card, CardContent } from "@/components/ui/card"
 
 const certifications = [
     {
+        title: "Certified Kubernetes Application Developer (CKAD)",
+        subtitle: "Issued in September 2025 by the Cloud Native Computing Foundation",
+        description:
+            "Demonstrated proficiency in designing, building, and deploying cloud-native applications on Kubernetes.",
+        image: "/icons/kubernetes.png",
+    },
+    {
         title: "AWS Certified Cloud Practitioner",
         subtitle: "Issued in August 2023 by Amazon Web Services",
         description:
